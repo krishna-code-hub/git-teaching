@@ -1,0 +1,2 @@
+Hello Git!
+This file will be modified for rebase practice.
